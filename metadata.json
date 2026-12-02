@@ -1,0 +1,6 @@
+{
+  "name": "VialB - Estudio Examen Teórico Clase B",
+  "description": "Plataforma interactiva de estudio y autoevaluación en tiempo real para el examen teórico de conducir Licencia Clase B con 280 preguntas oficiales, módulos temáticos y seguimiento de progreso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
